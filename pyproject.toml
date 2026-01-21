@@ -1,0 +1,24 @@
+[project]
+name = "uisp-api-mcp"
+version = "0.1.0"
+description = "UISP API MCP server"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.11"
+dependencies = [
+    "fastmcp>=2.10.6",
+    "httpx>=0.27.0",
+    "pydantic>=2.7.0",
+    "pydantic-settings>=2.3.0",
+    "pyyaml>=6.0",
+]
+
+[project.scripts]
+uisp-api-mcp = "uisp_api_mcp.__main__:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/uisp_api_mcp"]

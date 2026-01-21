@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "uisp": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "/path/to/uisp_api_mcp",
+        "run",
+        "uisp-api-mcp"
+      ],
+      "env": {
+        "UISP_BASE_URL": "https://your-uisp-instance.com",
+        "UISP_API_TOKEN": "your-api-token-here"
+      }
+    }
+  }
+}

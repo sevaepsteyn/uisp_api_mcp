@@ -1,0 +1,64 @@
+# UISP API MCP Blacklist Configuration
+# This file controls which API endpoints are excluded from the MCP server
+
+# Methods: Block all endpoints using these HTTP methods
+# Comment out methods you want to allow
+methods:
+  - POST      # Create operations
+  - PUT       # Update operations
+  - DELETE    # Delete operations
+  - PATCH     # Partial update operations
+
+# Tags: Any endpoint tagged with these will be excluded
+tags:
+  - Authorization  # Sensitive auth endpoints
+  - Users
+  - Server
+  - Tasks
+  - Discovery
+  - Firmware
+  - Traffic
+  - Export
+  - Vault
+  - Token
+  - Gateways
+  - Backups
+  - "Speed Test"
+  - CRM
+
+# Paths: Regex patterns to match paths that should be excluded
+# Examples:
+#   - /user/login         # exact match
+#   - /user/login.*       # starts with /user/login
+#   - .*/password.*       # contains /password/ anywhere
+#   - /devices/.*/system  # matches /devices/{id}/system
+paths:
+  - .*login.*
+  - .*logout.*
+  - .*password.*
+  - .*auth.*
+  - .*totp.*
+  - .*credential.*
+  - .*/discovered.*
+  - .*solarbeams.*
+  - .*epower.*
+  - .*toughswitches.*
+  - .*netflox.*
+  - .*devicves_aircube.*
+  - .*onus.*
+  - .*erouters.*
+  - .*uisprlxcs.*
+  - .*uisprs.*
+  - .*aircubes.*
+  - .*ospf.*
+  - .*vlans.*
+  - .*netflow.*
+  - .*wifirouter.*
+  - .*blackboxes.*
+  - .*udapi.*
+  - .*mactablerefresh.*
+  - .*olts.*
+  - .*eswitches.*
+  - .*import.*
+  - .*uispss.*
+  - .*operators.*
